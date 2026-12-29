@@ -1,4 +1,4 @@
-#MAX7219 Dot Matrix Scroller
+# MAX7219 Dot Matrix Scroller
 
 Scrolls a text message across the 8x8 LED dot matrix — classic "ticker" display.
 
